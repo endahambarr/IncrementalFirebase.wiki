@@ -7,6 +7,7 @@
 | ----- | ----- | ----- | ----- |
 | 09-09-2021 | 0.0 | Endah Ambar Risti | Initial Document |
 | 12-09-2021 | 0.1 | Endah Ambar Risti | Making Incremental Game |
+| 28-09-2021 | 0.5 | Endah Ambar Risti | Fix Bug Incremental Game |
 | 03-10-2021 | 1.0 | Endah Ambar Risti | Add Features: Local Save and Load User Progress |
 | 05-10-2021 | 1.2 | Endah Ambar Risti | Implementation Firebase to Save and Load to Cloud |
 
@@ -84,9 +85,10 @@ Game ini akan dibuat menggunakan Unity Engine ```(Unity2D)``` dan Firebase yang 
 
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
+![class diagram](https://github.com/endahambarr/Diagram/blob/main/Class%20Diagram2.png)
 
 ## ***4.2 Activity Diagram***
-
+![activity diagram](https://github.com/endahambarr/Diagram/blob/main/Diagram2.png)
 
 # **5 Administrative Data**
 ## ***5.1 Server***
