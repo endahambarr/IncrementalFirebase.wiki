@@ -85,10 +85,10 @@ Game ini akan dibuat menggunakan Unity Engine ```(Unity2D)``` dan Firebase yang 
 
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
-![class diagram](https://github.com/endahambarr/Diagram/blob/main/Class%20Diagram2.png)
+![class diagram](https://github.com/endahambarr/Diagram/blob/main/classDoagramRevisi.png)
 
 ## ***4.2 Activity Diagram***
-![activity diagram](https://github.com/endahambarr/Diagram/blob/main/Diagram2.png)
+![activity diagram](https://github.com/endahambarr/Diagram/blob/main/diagramActivityRevisi.png)
 
 # **5 Administrative Data**
 ## ***5.1 Server***
@@ -99,7 +99,14 @@ Game ini akan dibuat menggunakan Unity Engine ```(Unity2D)``` dan Firebase yang 
 |Username|EAR27|```bukan asli```|
 |Password|ear15|```bukan asli```|
 
-## ***5.2 Other***
+## ***5.2 Firebase***
+|**Item**|**Value**|**Note**|
+|---|---|---|
+|Firebase Account|ambarriris7@gmail.com|akun gmail|
+|Username|Endah Ambar||
+|Password|ear27|```bukan asli```|
+
+## ***5.3 Other***
 |**Item**|**Value**|**Note**|
 |---|---|---|
 |Google Store Account|ambarriris7@gmail.com|akun gmail|
@@ -110,7 +117,6 @@ Game ini akan dibuat menggunakan Unity Engine ```(Unity2D)``` dan Firebase yang 
 - AchievementController.cs : Digunakan untuk mengatur achievement, menampilkan pop up notifikasi achievement, dan mengatur tipe-tipe achievement.
 - ResourceController.cs : Digunakan untuk mengatur resource config, resource parent, resource prefab, tap text prefab, gold idon, gold info, dan auto collect info.
 - TapText.cs : Digunakan untuk menampilkan teks ketika player meng-klik coin.
-- GameManager.cs : Digunakan untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost.
 - AnalysisManager.cs : Digunakan untuk menganalisis game dan para player yang sedang online.
 - DebuggerOnScene : Digunakan untuk menjalankan game pada android.
 
